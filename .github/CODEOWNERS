@@ -1,0 +1,6 @@
+# Nothing in this repo has a named owner beyond devops: it is static assets (an image and fonts) served by
+# GitHub Pages.
+* @tao-com-official/devops
+
+# Workflows and this file need devops.
+/.github/ @tao-com-official/devops

@@ -1,0 +1,6 @@
+{
+  "$comment": "Read by the org security gate (security-gate (org)) from the base branch: a change here applies from the next PR on. See the ci-workflows README, Security gate.",
+  "mode": "enforce",
+  "funds_safety": "report",
+  "semgrep_exclude_rules": []
+}
