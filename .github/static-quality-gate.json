@@ -1,0 +1,21 @@
+{
+  "$comment": "Read by the org static quality gate (static-quality-gate (org)) from the base branch: a change here applies from the next PR on. See the ci-workflows README, Static quality gate.",
+  "mode": "enforce",
+  "checks": {
+    "workflows": "enforce",
+    "shellcheck": "enforce",
+    "hadolint": "enforce",
+    "pr-title": "report",
+    "files": "enforce",
+    "$js": "format, lint, types and deadcode are off unless set here (a rollout default, raised once every TS/JS repo has moved). A TS/JS repo sets each to report, then enforce once it is green.",
+    "format": "off",
+    "lint": "off",
+    "types": "off",
+    "deadcode": "off"
+  },
+  "exclude": [],
+  "js": {
+    "$comment": "For a repo with a package.json that turned the JS/TS checks on in checks: they run format:check, lint, typecheck and knip:gate. Leave package_manager out to read it from the lockfile.",
+    "working_directory": "."
+  }
+}
